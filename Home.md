@@ -4,7 +4,7 @@
 
 First, generate an API token for your account or project
 
-1. Go to https://pypi.org/manage/account/token/. 
+1. Go to https://pypi.org/manage/account/token/ or https://test.pypi.org/manage/account/token/.
 1. Set `Token name` to `pypi` and select `Scope` `Entire account`.
 1. Click `Create token` and copy the token.
 1. Follow the instructions on the page to store the token in `~/.pypirc`.
@@ -23,6 +23,7 @@ password = <TOKEN>
 
 [testpypi]
 repository = https://test.pypi.org/legacy/
+username = __token__
 username = <USER>
 ```
 
