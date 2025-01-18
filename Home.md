@@ -50,6 +50,7 @@ Testpypi is for testing the release process.
 ```
 git reset --hard
 flit publish --repository testpypi
+python3 -m pip install --index-url https://test.pypi.org/simple/ kindps
 ```
 
 Packages can be deleted from test.pypi.org but NOT reuploaded with the same version. 
